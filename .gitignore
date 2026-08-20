@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+Icon
+Icon?
+
+# Backups locais
+*.bak
+*.bak2
+index.html.bak
+index.html.bak2
